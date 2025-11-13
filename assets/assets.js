@@ -9,6 +9,8 @@ import visit_melbourne from "./visit_australia.jpg";
 import destination_finder from "./destination_finder.jpg";
 import maths_game from "./maths_game.jpg";
 import arrow from "./arrow.png";
+import linkedInLogo from "./linkedInLogo.png";
+import githubLogo from "./githubLogo.png";
 
 export const assets = {
   //   profile_image,
@@ -22,6 +24,8 @@ export const assets = {
   destination_finder,
   maths_game,
   arrow,
+  linkedInLogo,
+  githubLogo,
 };
 
 export const workData = [
