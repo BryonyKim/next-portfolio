@@ -11,6 +11,8 @@ import maths_game from "./maths_game.jpg";
 import arrow from "./arrow.png";
 import linkedInLogo from "./linkedInLogo.png";
 import githubLogo from "./githubLogo.png";
+import sun_icon from "./sun_icon.png";
+import menu_white from "./menu_white.png";
 
 export const assets = {
   //   profile_image,
@@ -26,6 +28,8 @@ export const assets = {
   arrow,
   linkedInLogo,
   githubLogo,
+  sun_icon,
+  menu_white,
 };
 
 export const workData = [

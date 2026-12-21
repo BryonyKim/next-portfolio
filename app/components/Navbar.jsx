@@ -2,7 +2,7 @@ import { assets } from "@/assets/assets";
 import Image from "next/image";
 import React, { useEffect, useRef, useState } from "react";
 
-const Navbar = () => {
+const Navbar = ({ isDarkMode, setIsDarkMode }) => {
   const sideMenuRef = useRef();
   const openMenu = () => {
     sideMenuRef.current.style.transform = "translateX(-16rem)";
@@ -14,7 +14,7 @@ const Navbar = () => {
   return (
     <>
       <nav
-        className={`w-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50 bg-grey text-darkHover shadow-`}
+        className={`w-full fixed px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between z-50 bg-grey text-darkHover shadow- dark:bg-darkTheme dark:text-grey dark:border-b dark:border-grey`}
       >
         <a className="font-Whisper text-2xl md:text-2xl" href="#top">
           Bryony Kim
@@ -38,7 +38,7 @@ const Navbar = () => {
             </a>
           </li>
           <li>
-            <a className="font-Ovo" href="#work">
+            <a className="font-Ovo" href="#devprojects">
               My Work
             </a>
           </li>
@@ -49,8 +49,12 @@ const Navbar = () => {
           </li>
         </ul>
         <div className="flex items-center gap-4">
-          <button>
-            <Image src={assets.dark_mode} alt="" className="w-4" />
+          <button onClick={() => setIsDarkMode((prev) => !prev)}>
+            <Image
+              src={isDarkMode ? assets.sun_icon : assets.dark_mode}
+              alt=""
+              className="w-4"
+            />
           </button>
           <a
             href="#contact"
@@ -60,7 +64,11 @@ const Navbar = () => {
             {/* <Image src={assets.arrow_icon} alt="arrow" className='w-3'/> */}
           </a>
           <button className="block md:hidden ml-3" onClick={openMenu}>
-            <Image src={assets.menu_icon} alt="" className="w-4" />
+            <Image
+              src={isDarkMode ? assets.menu_white : assets.menu_icon}
+              alt=""
+              className="w-4"
+            />
           </button>
         </div>
 

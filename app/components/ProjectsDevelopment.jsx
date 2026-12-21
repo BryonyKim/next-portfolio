@@ -5,8 +5,8 @@ import { devProjectData } from "@/assets/assets";
 const ProjectsDevelopment = () => {
   return (
     <div>
-      <div id="devprojects" className="w-full px-[12%] py-20 scroll-mt-20">
-        <h2 className="text-xl md:text-2xl my-3 font-Quicksand text-darkHover text-center">
+      <div id="devprojects" className="w-full px-[12%] py-5 scroll-mt-20">
+        <h2 className="text-xl md:text-2xl my-3 font-Quicksand text-darkHover text-center dark:text-lightHover">
           Development Projects
         </h2>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 my-10">
@@ -14,7 +14,7 @@ const ProjectsDevelopment = () => {
             ({ image, title, link, description, skills }, index) => (
               <div
                 key={index}
-                className="border border-darkHover rounded-lg px-5 py-6 hover:shadow-darkShadow hover:bg-lightHover hover:-translate-y-1 duration-500"
+                className="border border-darkHover rounded-lg px-5 py-6 hover:shadow-darkShadow hover:bg-lightHover hover:-translate-y-1 duration-500 dark:border-lightHover"
               >
                 <a href={link}>
                   <Image src={image} alt="projectimage" className="w-100" />
@@ -25,9 +25,11 @@ const ProjectsDevelopment = () => {
                   </h3>
                 </a>
                 <p className="text-lg my-4 leading-5">{description}</p>
-                <p className="text-sm text-darkGrey my-4 leading-5">{skills}</p>
+                <p className="text-sm text-darkGrey my-4 leading-5 dark:text-lightHover">
+                  {skills}
+                </p>
               </div>
-            )
+            ),
           )}
         </div>
       </div>

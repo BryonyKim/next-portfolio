@@ -6,13 +6,13 @@ import { education, experience } from "@/assets/assets";
 const About = () => {
   return (
     <div>
-      <div id="about" className="w-full px-[12%] py-20 scroll-mt-20">
-        <h2 className="text-xl md:text-2xl my-3 font-Quicksand text-darkHover text-center">
+      <div id="about" className="w-full px-[12%] pt-20 scroll-mt-20">
+        <h2 className="text-xl md:text-2xl my-3 font-Quicksand text-darkHover text-center dark:text-lightHover">
           About Me
         </h2>
         {/* flex w-full flex-col lg:flex-row */}
-        <div className="grid lg:grid-cols-2 items-center gap-2 my-20">
-          <div className="flex-1 rounded-full mx-auto mb-20">
+        <div className="grid lg:grid-cols-2 items-center gap-2 my-5">
+          <div className="flex-1 rounded-full mx-auto mb-0">
             <Image
               src={assets.profile_pic}
               alt="photo"
