@@ -4,7 +4,7 @@ import menu_icon from "./menu_icon.png";
 import close from "./close.png";
 import white_close from "./white_close.png";
 import profile_pic from "./profile_pic.jpg";
-import download_icon from "./download_icon.png";
+import download from "./download.png";
 import visit_melbourne from "./visit_australia.jpg";
 import destination_finder from "./destination_finder.jpg";
 import maths_game from "./maths_game.jpg";
@@ -13,6 +13,10 @@ import linkedInLogo from "./linkedInLogo.png";
 import githubLogo from "./githubLogo.png";
 import sun_icon from "./sun_icon.png";
 import menu_white from "./menu_white.png";
+import arrow_white from "./arrow_light.png";
+import github_white from "./github-white.png";
+import linkedin_white from "./linkedin-white.png";
+import download_white from "./download-white.png";
 
 export const assets = {
   //   profile_image,
@@ -21,7 +25,7 @@ export const assets = {
   close,
   white_close,
   profile_pic,
-  download_icon,
+  download,
   visit_melbourne,
   destination_finder,
   maths_game,
@@ -30,6 +34,10 @@ export const assets = {
   githubLogo,
   sun_icon,
   menu_white,
+  arrow_white,
+  github_white,
+  linkedin_white,
+  download_white,
 };
 
 export const workData = [

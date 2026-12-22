@@ -21,29 +21,44 @@ const Navbar = ({ isDarkMode, setIsDarkMode }) => {
         </a>
         {/* <Image src={assets.logo alt="logo" className='w-28 cursor-pointer mr-14'/> */}
 
-        <ul className="hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3">
+        <ul className="hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 bg-white shadow-sm bg-opacity-50 border border-grey bg-darkGrey/10 hover:bg-darkHover hover:text-grey dark:bg-darkHover dark:hover:bg-darkGrey">
           <li>
-            <a className="font-Ovo" href="#top">
+            <a
+              className="font-Ovo dark:hover:text-darkHover hover:text-darkGrey"
+              href="#top"
+            >
               Home
             </a>
           </li>
           <li>
-            <a className="font-Ovo" href="#about">
+            <a
+              className="font-Ovo dark:hover:text-darkHover hover:text-darkGrey"
+              href="#about"
+            >
               About
             </a>
           </li>
           <li>
-            <a className="font-Ovo" href="#experience">
+            <a
+              className="font-Ovo dark:hover:text-darkHover hover:text-darkGrey"
+              href="#experience"
+            >
               Experience
             </a>
           </li>
           <li>
-            <a className="font-Ovo" href="#devprojects">
+            <a
+              className="font-Ovo dark:hover:text-darkHover hover:text-darkGrey"
+              href="#devprojects"
+            >
               My Work
             </a>
           </li>
           <li>
-            <a className="font-Ovo" href="#contact">
+            <a
+              className="font-Ovo dark:hover:text-darkHover hover:text-darkGrey"
+              href="#contact"
+            >
               Contact Me
             </a>
           </li>
@@ -58,7 +73,7 @@ const Navbar = ({ isDarkMode, setIsDarkMode }) => {
           </button>
           <a
             href="#contact"
-            className="font-Ovo hidden lg:flex items-center gap-3 px-10 py-2.5 border border-gray-500 rounded-full ml-4"
+            className="font-Ovo hidden lg:flex items-center gap-3 px-10 py-2.5 border border-gray-500 rounded-full ml-4 bg-darkGrey/10 duration-500 hover:bg-darkHover hover:text-lightHover dark:bg-darkHover dark:hover:bg-darkGrey"
           >
             Contact
             {/* <Image src={assets.arrow_icon} alt="arrow" className='w-3'/> */}
@@ -84,27 +99,27 @@ const Navbar = ({ isDarkMode, setIsDarkMode }) => {
               className="w-5 cursor-pointer"
             />
           </div>
-          <li>
+          <li className="hover:text-darkGrey">
             <a className="font-Ovo" onClick={closeMenu} href="#top">
               Home
             </a>
           </li>
-          <li>
+          <li className="hover:text-darkGrey">
             <a className="font-Ovo" onClick={closeMenu} href="#about">
               About
             </a>
           </li>
-          <li>
+          <li className="hover:text-darkGrey">
             <a className="font-Ovo" onClick={closeMenu} href="#services">
               Services
             </a>
           </li>
-          <li>
+          <li className="hover:text-darkGrey">
             <a className="font-Ovo" onClick={closeMenu} href="#work">
               My Work
             </a>
           </li>
-          <li>
+          <li className="hover:text-darkGrey">
             <a className="font-Ovo" onClick={closeMenu} href="#contact">
               Contact
             </a>

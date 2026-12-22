@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import { assets } from "@/assets/assets";
 import Image from "next/image";
 
-const Contact = () => {
+const Contact = ({ isDarkMode, setIsDarkMode }) => {
   const [result, setResult] = useState("");
 
   const onSubmit = async (event) => {
@@ -31,7 +31,7 @@ const Contact = () => {
   return (
     <div
       id="contact"
-      className="w-full px-[12%] py-5 scroll-mt-20 mx-auto bg-grey bg-[length:90%_auto] dark:bg-darkTheme dark:border-t dark:border-lightHover"
+      className="w-full px-[12%] py-4 scroll-mt-20 mx-auto bg-grey/40 bg-[length:90%_auto] dark:bg-grey/10"
     >
       <div className="w-full items-center my-5 mx-auto">
         <div className="text-center">
@@ -69,10 +69,19 @@ const Contact = () => {
             <p className="mt-4">{result}</p>
             <button
               type="submit"
-              className="py-3 px-8 w-max flex items-center justify-between gap-2 border rounded-full border-darkHover text-darkHover rounded-full mx-auto hover:bg-darkHover hover:text-lightHover duration-500 dark:border-lightHover dark:text-lightHover"
+              className="group py-3 px-8 w-max flex items-center justify-between gap-2 border rounded-full border-darkHover text-darkHover rounded-full mx-auto bg-darkGrey/10 hover:bg-darkHover hover:text-lightHover hover:border-lightHover duration-500 dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkGrey"
             >
-              submit now{" "}
-              <Image src={assets.arrow} alt="" className="w-4"></Image>
+              Submit Now{" "}
+              <Image
+                src={isDarkMode ? assets.arrow_white : assets.arrow}
+                alt=""
+                className="w-4 block group-hover:hidden"
+              ></Image>
+              <Image
+                src={assets.arrow_white}
+                alt=""
+                className="w-4 hidden group-hover:block"
+              ></Image>
             </button>
           </form>
         </div>

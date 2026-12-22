@@ -3,7 +3,7 @@ import Image from "next/image";
 import React from "react";
 import { education, experience } from "@/assets/assets";
 
-const Experience = () => {
+const Experience = ({ isDarkMode, setIsDarkMode }) => {
   return (
     <div>
       <div
@@ -16,14 +16,23 @@ const Experience = () => {
               Experience
             </h2>
           </div>
-          <div className="">
+          <div className="py-2 px-2 flex flex-col sm:flex-row items-center">
             <a
               href="/BryonySeth_Resume.pdf"
               download
-              className="px-5 py-0 border rounded-full border-darkHover flex items-center gap-3 text-darkHover hover:bg-darkHover hover:text-lightHover w-32 mx-auto dark:border-lightHover dark:text-lightHover"
+              className="group px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover mx-auto dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkGrey"
             >
               Resume
-              <Image src={assets.download_icon} alt="" className="w-6" />
+              <Image
+                src={isDarkMode ? assets.download_white : assets.download}
+                alt=""
+                className="w-6 block group-hover:hidden"
+              />
+              <Image
+                src={assets.download_white}
+                alt=""
+                className="w-6 hidden group-hover:block"
+              />
             </a>
           </div>
         </div>
@@ -62,7 +71,7 @@ const Experience = () => {
             {/* in () are the attribute titles from infoList in assets.js file*/}
             {education.map(({ title, description }, index) => (
               <li
-                className="rounded-xl p-6 border-[0.5px] border-darkHover rounded-xl hover:shadow-darkShadow"
+                className="rounded-xl p-6 border-[0.5px] border-darkHover rounded-xl hover:shadow-darkShadow dark:border-lightHover dark:hover:shadow-lightShadow"
                 key={index}
               >
                 <h3 className="mb-3 font-semibold text-darkHover dark:text-lightHover dark:font-normal dark:underline">

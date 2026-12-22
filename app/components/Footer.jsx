@@ -2,7 +2,7 @@ import { assets } from "@/assets/assets";
 import Image from "next/image";
 import React from "react";
 
-const Footer = () => {
+const Footer = ({ isDarkMode, setIsDarkMode }) => {
   return (
     <div className="mb-0 font-Ovo">
       <div className="text-center bg-grey pb-10 border-t border-darkGrey pt-10 dark:border-lightHover dark:text-lightHover dark:bg-darkTheme">
@@ -17,7 +17,7 @@ const Footer = () => {
 "
           >
             <Image
-              src={assets.linkedInLogo}
+              src={isDarkMode ? assets.linkedin_white : assets.linkedInLogo}
               alt=""
               className="w-6 items-center mx-auto mt-4"
             />
@@ -25,7 +25,7 @@ const Footer = () => {
 
           <a target="_blank" href="https://github.com/BryonyKim">
             <Image
-              src={assets.githubLogo}
+              src={isDarkMode ? assets.github_white : assets.githubLogo}
               alt=""
               className="w-6 items-center mx-auto mt-4"
             />
