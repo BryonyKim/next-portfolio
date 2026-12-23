@@ -22,7 +22,7 @@ const ProjectsDesign = ({ isDarkMode, setIsDarkMode }) => {
                 {/* <a href={link}>
                   <Image src={image} alt="projectimage" className="w-100" />
                 </a> */}
-                <div className="group rounded-full flex mx-auto text-semiBold text-darkHover bg-grey absolute bottom-2 left-1/2 -translate-x-1/2 py-3 px-8 items-center justify-between border border-darkHover-500 hover:bg-darkHover hover:text-grey dark:bg-darkHover dark:text-grey dark:hover:bg-darkGrey">
+                <div className="group rounded-full flex mx-auto text-semiBold text-darkHover bg-grey absolute bottom-2 left-1/2 -translate-x-1/2 py-3 px-8 items-center justify-between border border-darkHover-500 hover:bg-darkHover hover:text-grey dark:bg-darkHover dark:text-grey dark:hover:bg-darkModeHover dark:hover:border-white">
                   <a target="_blank" href={link}>
                     <h3 className="font-Ovo my-0 text-center">View</h3>
                   </a>

@@ -5,7 +5,7 @@ import React from "react";
 
 const Header = ({ isDarkMode, setIsDarkMode }) => {
   return (
-    <div className="w11/12 max-w-3xl text-center mx-auto h-screen flex flex-col items-center justify-center gap-4 pb-20 mb-10">
+    <div className="w-full px-[12%] md:w11/12 md:px-[2%] md:pb-10 max-w-3xl text-center mx-auto h-screen flex flex-col items-center justify-center gap-4 pb-40 md:mb-20">
       <div className="pt-60 pb-10">
         <Image src={assets.profile_pic} alt="" className="rounded-full w-32" />
       </div>
@@ -24,14 +24,14 @@ const Header = ({ isDarkMode, setIsDarkMode }) => {
       <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
         <a
           href="#contact"
-          className="px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkGrey"
+          className="px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkModeHover dark:hover:border-white/70"
         >
           Contact
         </a>
         <a
           href="/BryonySeth_Resume.pdf"
           download
-          className="group px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkGrey"
+          className="group px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkModeHover dark:hover:border-white/70"
         >
           Resume
           <Image

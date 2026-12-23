@@ -20,7 +20,7 @@ const Experience = ({ isDarkMode, setIsDarkMode }) => {
             <a
               href="/BryonySeth_Resume.pdf"
               download
-              className="group px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover mx-auto dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkGrey"
+              className="group px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover mx-auto dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkModeHover dark:hover:border-white/70"
             >
               Resume
               <Image
@@ -46,7 +46,7 @@ const Experience = ({ isDarkMode, setIsDarkMode }) => {
             <Image src={assets.download_icon} alt="" className="w-6" />
           </a>
         </div> */}
-        <div className="items-center justify-center">
+        <div className="items-center justify-center py-5">
           <h5 className="text-xl md:text-2xl mb-3 font-Quicksand text-darkHover text-center dark:text-lightHover">
             Commercial Experience
           </h5>
@@ -58,12 +58,12 @@ const Experience = ({ isDarkMode, setIsDarkMode }) => {
                 <h3 className="my-3 font-semibold text-darkHover px-4 dark:text-lightHover dark:font-normal dark:underline">
                   {title}
                 </h3>
-                <p className="text-md text-justify px-4">{description}</p>
+                <p className="text-md md:text-justify px-4">{description}</p>
               </li>
             ))}
           </ul>
         </div>
-        <div className="text-center">
+        <div className="text-center py-5">
           <h5 className="text-xl md:text-2xl my-4 font-Quicksand text-darkHover dark:text-lightHover">
             Education
           </h5>
@@ -82,11 +82,11 @@ const Experience = ({ isDarkMode, setIsDarkMode }) => {
             ))}
           </ul>
         </div>
-        <div className="px-4">
+        <div className="px-4 py-5 md:px-10">
           <h5 className="text-xl md:text-2xl my-4 font-Quicksand text-darkHover text-center dark:border-lightHover dark:text-lightHover">
             Soft Skills
           </h5>
-          <p className="px-9 text-md">
+          <p className="text-md md:px-10">
             I have experience working in office roles, which gave me the
             opportunity to work with clients and colleagues alike to improve my
             communication skills, develop a strong attention to detail,
@@ -94,14 +94,14 @@ const Experience = ({ isDarkMode, setIsDarkMode }) => {
             Microsoft Office programmes.
           </p>
 
-          <p className="px-9 text-md">
+          <p className="text-md md:px-10">
             I also have experience working in sales-based photography and
             customer service roles in the tourism industry, where I worked with
             colleagues and customers from diverse backgrounds and gained
             excellent team working skills.
           </p>
 
-          <p className="px-9 text-md">
+          <p className="text-md md:px-10">
             I have travelled extensively and both volunteered and worked
             overseas. I love working in diverse and collaborative team
             environments.

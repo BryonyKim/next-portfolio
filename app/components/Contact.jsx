@@ -48,14 +48,14 @@ const Contact = ({ isDarkMode, setIsDarkMode }) => {
                 type="text"
                 placeholder="Enter your name"
                 required
-                className="flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white"
+                className="flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white dark:bg-lightHover/30 dark:border-white/70"
                 name="name"
               />
               <input
                 type="email"
                 placeholder="Enter your email"
                 required
-                className="flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white"
+                className="flex-1 p-3 outline-none border-[0.5px] border-gray-400 rounded-md bg-white dark:bg-lightHover/30 dark:border-white/70"
                 name="email"
               />
             </div>
@@ -63,13 +63,13 @@ const Contact = ({ isDarkMode, setIsDarkMode }) => {
               rows="6"
               placeholder="enter your message"
               required
-              className="w-full p-4 outline-none border-[0.5px] border-gray-400 rounded-md bg-white mb-6"
+              className="w-full p-4 outline-none border-[0.5px] border-gray-400 rounded-md bg-white mb-6 dark:bg-lightHover/30 dark:border-white/70"
               name="message"
             ></textarea>
             <p className="mt-4">{result}</p>
             <button
               type="submit"
-              className="group py-3 px-8 w-max flex items-center justify-between gap-2 border rounded-full border-darkHover text-darkHover rounded-full mx-auto bg-darkGrey/10 hover:bg-darkHover hover:text-lightHover hover:border-lightHover duration-500 dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkGrey"
+              className="group py-3 px-8 w-max flex items-center justify-between gap-2 border rounded-full border-darkHover text-darkHover rounded-full mx-auto bg-darkGrey/10 hover:bg-darkHover hover:text-lightHover hover:border-lightHover duration-500 dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkModeHover dark:hover:border-white/70"
             >
               Submit Now{" "}
               <Image

@@ -14,6 +14,7 @@ module.exports = {
       darkGrey: "#57595aff",
       black: "#070707ff",
       white: "#ffffff",
+      darkModeHover: "#695B72",
     },
     fontFamily: {
       Outfit: ["Outfit", "sans-serif"],

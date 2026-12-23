@@ -30,7 +30,7 @@ const About = () => {
               sites, microsites and portals from design, both from scratch and
               expanding on existing web projects.
             </p>
-            <p className="mb-10 max-w-2xl mx-auto">
+            <p className="mb-2 max-w-2xl mx-auto">
               I have also completed a number of example projects ranging from a
               maths game, made using JavaScript, to a food blog, powered by
               WordPress. Please see the 'Projects' page to view these and more
