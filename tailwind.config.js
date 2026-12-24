@@ -13,6 +13,8 @@ module.exports = {
       grey: "#f8f9faff",
       darkGrey: "#57595aff",
       black: "#070707ff",
+      white: "#ffffff",
+      darkModeHover: "#695B72",
     },
     fontFamily: {
       Outfit: ["Outfit", "sans-serif"],
@@ -26,5 +28,6 @@ module.exports = {
     },
     extend: {},
   },
+  darkMode: "selector",
   plugins: [],
 };

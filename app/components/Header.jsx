@@ -3,14 +3,14 @@ import { Asset } from "next/font/google";
 import Image from "next/image";
 import React from "react";
 
-const Header = () => {
+const Header = ({ isDarkMode, setIsDarkMode }) => {
   return (
-    <div className="w11/12 max-w-3xl text-center mx-auto h-screen flex flex-col items-center justify-center gap-4">
+    <div className="w-full px-[12%] md:w11/12 md:px-[2%] md:pb-10 max-w-3xl text-center mx-auto h-screen flex flex-col items-center justify-center gap-4 pb-40 md:mb-20">
       <div className="pt-60 pb-10">
         <Image src={assets.profile_pic} alt="" className="rounded-full w-32" />
       </div>
 
-      <h1 className="text-3xl sm:text-6xl lg:text-[66px] mb-3 text-darkHover font-Quicksand">
+      <h1 className="text-3xl sm:text-6xl lg:text-[66px] mb-3 text-darkHover font-Quicksand dark:text-lightHover">
         Web Developer and UX Designer
       </h1>
       <p className="max-w-2xl mx-auto">
@@ -24,17 +24,26 @@ const Header = () => {
       <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
         <a
           href="#contact"
-          className="px-10 py-3 border rounded-full border-darkHover flex items-center gap-2 text-darkHover"
+          className="px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkModeHover dark:hover:border-white/70"
         >
           Contact
         </a>
         <a
           href="/BryonySeth_Resume.pdf"
           download
-          className="px-10 py-3 border rounded-full border-darkHover flex items-center gap-2 text-darkHover"
+          className="group px-8 py-3 border rounded-full border-darkHover flex items-center gap-2 bg-darkGrey/10 text-darkHover hover:bg-darkHover hover:text-lightHover dark:border-lightHover dark:text-lightHover dark:bg-darkHover dark:hover:bg-darkModeHover dark:hover:border-white/70"
         >
           Resume
-          <Image src={assets.download_icon} alt="" className="w-6" />
+          <Image
+            src={isDarkMode ? assets.download_white : assets.download}
+            alt=""
+            className="w-6 block group-hover:hidden"
+          />
+          <Image
+            src={assets.download_white}
+            alt=""
+            className="w-6 hidden group-hover:block"
+          />
         </a>
       </div>
     </div>

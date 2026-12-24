@@ -4,11 +4,28 @@ import menu_icon from "./menu_icon.png";
 import close from "./close.png";
 import white_close from "./white_close.png";
 import profile_pic from "./profile_pic.jpg";
-import download_icon from "./download_icon.png";
-import visit_melbourne from "./visit_australia.jpg";
+import download from "./download.png";
+import visit_aus from "./visit_australia.jpg";
 import destination_finder from "./destination_finder.jpg";
 import maths_game from "./maths_game.jpg";
 import arrow from "./arrow.png";
+import linkedInLogo from "./linkedInLogo.png";
+import githubLogo from "./githubLogo.png";
+import sun_icon from "./sun_icon.png";
+import menu_white from "./menu_white.png";
+import arrow_white from "./arrow_light.png";
+import github_white from "./github-white.png";
+import linkedin_white from "./linkedin-white.png";
+import download_white from "./download-white.png";
+import photosite from "./photosite.png";
+import webdev from "./webdev.png";
+import notesapp from "./notes_app.jpg";
+import stopwatch from "./Stopwatch.jpg";
+import doodle from "./doodle.jpg";
+import climate from "./climate.png";
+import food from "./food_blog.jpg";
+import distance from "./distance.png";
+import visit from "./visit.png";
 
 export const assets = {
   //   profile_image,
@@ -17,11 +34,28 @@ export const assets = {
   close,
   white_close,
   profile_pic,
-  download_icon,
-  visit_melbourne,
+  download,
+  visit_aus,
   destination_finder,
   maths_game,
   arrow,
+  linkedInLogo,
+  githubLogo,
+  sun_icon,
+  menu_white,
+  arrow_white,
+  github_white,
+  linkedin_white,
+  download_white,
+  photosite,
+  webdev,
+  notesapp,
+  stopwatch,
+  doodle,
+  climate,
+  food,
+  distance,
+  visit,
 };
 
 export const workData = [
@@ -80,11 +114,26 @@ export const education = [
 
 export const devProjectData = [
   // image, title, link, description, skills
+
   {
-    image: assets.visit_melbourne,
-    title: "Visit Melbourne",
-    link: "https://bryonykimwebdev.com/VisitMelbourne/index.html",
-    description: "A tourism website for things to do in Melbourne.",
+    image: assets.photosite,
+    title: "Photography Site",
+    link: "https://bryonykimphotography.com/",
+    description: "A photography e-commerce store.",
+    skills: "WordPress, WooCommerce",
+  },
+  {
+    image: assets.webdev,
+    title: "My First Website",
+    link: "https://bryonykimwebdev.com/",
+    description: "My first website - a basic about me website.",
+    skills: "php, HTML, CSS, Bootstrap",
+  },
+  {
+    image: assets.visit_aus,
+    title: "Visit Australia",
+    link: "https://bryonykimwebdev.com/visitAustalia/index.html",
+    description: "A tourism website for things to do in Australia.",
     skills: "HTML, CSS, Bootstrap",
   },
 
@@ -94,14 +143,67 @@ export const devProjectData = [
     link: "https://bryonykimwebdev.com/mathsGame/mathsgame.html",
     description:
       "An interactive maths game with 9 levels of increasing difficulty.",
-    skills: "HTML, CSS, Bootstrap",
+    skills: "HTML, CSS, Bootstrap, JavaScript",
   },
   {
     image: assets.destination_finder,
     title: "Destination Finder",
     link: "https://bryonykimwebdev.com/appLandingPage/index.html",
-    description: "A landing page to advertise a company app.",
+    description:
+      "A landing page to advertise a company app. Links are not functional.",
     skills: "HTML, CSS, Bootstrap",
+  },
+  {
+    image: assets.notesapp,
+    title: "Notes",
+    link: "https://bryonykimwebdev.com/NotesApp/index.php",
+    description:
+      "Make, store, edit and delete important notes here so you don't forget a thing.",
+    skills: "HTML, CSS, Bootstrap, jQuery, PHP, MySQL, Ajax",
+  },
+  {
+    image: assets.stopwatch,
+    title: "Stopwatch",
+    link: "https://bryonykimwebdev.com/stopwatch/index.html",
+    description:
+      "A stopwatch with a lap tracking feature to compare recorded times.",
+    skills: "HTML, CSS, jQuery, Bootstrap",
+  },
+  {
+    image: assets.doodle,
+    title: "Doodle",
+    link: "https://bryonykimwebdev.com/stopwatch/index.html",
+    description:
+      "A drawing app with save function. This is not compatible with touch screens. ",
+    skills: "HTML, HTML5 Canvas, CSS, jQuery UI",
+  },
+  {
+    image: assets.distance,
+    title: "Distance between Cities",
+    link: "https://bryonykimwebdev.com/DistanceBetweenCities/",
+    description: "Calculate the distance and driving time between two cities.",
+    skills: "HTML, CSS, Google Maps APIs, JavaScript, Bootstrap",
+  },
+  {
+    image: assets.climate,
+    title: "Climate Conference",
+    link: "https://bryonykimwebdev.com/ClimateConference/",
+    description: "Homepage mock up from design.",
+    skills: "WordPress, Advanced Custom Fields, php, CSS",
+  },
+  {
+    image: assets.food,
+    title: "Taste the World",
+    link: "https://bryonykimwebdev.com/wp/",
+    description: "A food blog. Powered by WordPress.",
+    skills: "WordPress, CSS",
+  },
+  {
+    image: assets.visit,
+    title: "Visit Melbourne",
+    link: "https://bryonykimwebdev.com/VisitMelbourne/index.html",
+    description: "A basic HTML multipage website.",
+    skills: "HTML, CSS",
   },
 ];
 
